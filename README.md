@@ -6,4 +6,4 @@
 <a href="https://www.credly.com/badges/cf78b8e8-3ed0-4ea9-a566-0ce11737b03d" title="AWS Partner: Technical Accredited - Training Badge"><img src="https://images.credly.com/size/80x80/images/8f006312-3154-45bf-a845-4a043641e83c/blob" alt="AWS Partner: Technical Accredited - Training Badge" width="80" height="80"></a>
 <!--END_SECTION:badges-->
 
-<!-- Last updated: 2026-11-02 -->
+<!-- Last updated: 2026-12-02 -->
